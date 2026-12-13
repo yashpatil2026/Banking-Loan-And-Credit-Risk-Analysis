@@ -124,4 +124,4 @@ To understand loan portfolio performance and credit risk through interactive das
 
 👨‍💻 Author
 
-Yash Patil
+YASH PATIL
